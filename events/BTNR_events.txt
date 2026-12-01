@@ -1,0 +1,237 @@
+add_namespace = btnr
+
+# The Eternal Chief Awakens: Complete Recovery & Radical Kemalist Consolidation
+country_event = {
+	id = btnr.1
+	title = btnr.1.t
+	desc = btnr.1.desc
+	picture = GFX_report_event_tur_ataturk_determined
+
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+			clr_country_flag = TUR_btnr_treatment_in_progress
+			clr_country_flag = TUR_ataturk_getting_sickly
+			clear_variable = TUR_ataturk_sickness_factor_var
+			clear_variable = TUR_ataturk_health_bar
+			set_country_flag = TUR_ataturk_fully_recovered_flag
+			set_country_flag = TUR_ataturk_military_service_flag
+			mark_focus_tree_layout_dirty = yes
+		}
+	}
+
+	option = {
+		name = btnr.1.a
+		add_stability = 0.15
+		add_war_support = 0.20
+		add_political_power = 100
+
+		set_politics = {
+			ruling_party = fascism
+			elections_allowed = no
+		}
+		add_popularity = {
+			ideology = fascism
+			popularity = 0.40
+		}
+
+		promote_character = {
+			character = TUR_mustafa_kemal_ataturk
+			ideology = fascism_ideology
+		}
+
+		if = {
+			limit = {
+				has_country_leader_with_trait = infirm
+			}
+			remove_country_leader_trait = infirm
+		}
+		if = {
+			limit = {
+				has_country_leader_with_trait = the_absentee_president
+			}
+			remove_country_leader_trait = the_absentee_president
+		}
+
+		TUR_mustafa_kemal_ataturk = {
+			add_country_leader_role = {
+				character = TUR_mustafa_kemal_ataturk
+				country_leader = {
+					expire = "1965.1.1.1"
+					ideology = fascism_ideology
+					traits = {
+						TUR_ebedi_sef
+					}
+				}
+			}
+		}
+
+		if = {
+			limit = {
+				has_idea = TUR_ismet_inonu
+			}
+			remove_ideas = TUR_ismet_inonu
+			add_ideas = TUR_recep_peker
+		}
+		else_if = {
+			limit = {
+				has_idea = TUR_celal_bayar
+			}
+			remove_ideas = TUR_celal_bayar
+			add_ideas = TUR_recep_peker
+		}
+
+		news_event = { id = btnr.2 hours = 6 }
+	}
+}
+
+# World News Event: Atatürk Recovers
+news_event = {
+	id = btnr.2
+	title = btnr.2.t
+	desc = btnr.2.desc
+	picture = GFX_news_event_turkey_affirms_interest_in_protecting_balkans
+
+	is_triggered_only = yes
+	major = yes
+
+	option = {
+		name = btnr.2.a
+		trigger = {
+			tag = TUR
+		}
+	}
+
+	option = {
+		name = btnr.2.b
+		trigger = {
+			NOT = { tag = TUR }
+		}
+	}
+}
+
+# Demand Hatay Immediately
+country_event = {
+	id = btnr.10
+	title = btnr.10.t
+	desc = btnr.10.desc
+	picture = GFX_report_event_tur_inonu_diplomacy
+
+	is_triggered_only = yes
+
+	option = {
+		name = btnr.10.a # Accept Turkish sovereignty over Hatay
+		ai_chance = {
+			factor = 85
+			modifier = {
+				factor = 0
+				TUR = { is_in_faction_with = GER }
+			}
+		}
+		TUR = {
+			transfer_state = 799
+			country_event = { id = btnr.11 days = 1 }
+		}
+	}
+
+	option = {
+		name = btnr.10.b # Refuse
+		ai_chance = {
+			factor = 15
+		}
+		TUR = {
+			create_wargoal = {
+				type = take_state_focus
+				target = FRA
+				generator = { 799 }
+			}
+		}
+	}
+}
+
+# Hatay Transferred
+country_event = {
+	id = btnr.11
+	title = btnr.11.t
+	desc = btnr.11.desc
+	picture = GFX_report_event_generic_read_write
+
+	is_triggered_only = yes
+
+	option = {
+		name = btnr.11.a
+		add_stability = 0.05
+		add_war_support = 0.05
+	}
+}
+
+# Bozkurt Pact: Invitation to Saadabad Allies
+country_event = {
+	id = btnr.20
+	title = btnr.20.t
+	desc = btnr.20.desc
+	picture = GFX_report_event_tur_the_saadabad_pact
+
+	is_triggered_only = yes
+
+	option = {
+		name = btnr.20.a # Join Bozkurt Pact
+		ai_chance = {
+			factor = 90
+		}
+		if = {
+			limit = { is_in_faction = yes }
+			leave_faction = yes
+		}
+		TUR = {
+			add_to_faction = ROOT
+		}
+	}
+
+	option = {
+		name = btnr.20.b # Refuse
+		ai_chance = {
+			factor = 10
+		}
+		TUR = {
+			create_wargoal = {
+				type = puppet_focus
+				target = ROOT
+			}
+		}
+	}
+}
+
+# Axis Partnership: Germany Response
+country_event = {
+	id = btnr.30
+	title = btnr.30.t
+	desc = btnr.30.desc
+	picture = GFX_report_event_german_turkish_pact
+
+	is_triggered_only = yes
+
+	option = {
+		name = btnr.30.a # Welcome Turkey into the Axis
+		ai_chance = {
+			factor = 100
+		}
+		if = {
+			limit = { TUR = { is_in_faction = yes } }
+			TUR = { leave_faction = yes }
+		}
+		GER = {
+			add_to_faction = TUR
+		}
+		TUR = {
+			add_tech_bonus = {
+				name = btnr_axis_tech_bonus
+				bonus = 1.0
+				uses = 2
+				category = armor
+				category = synth_resources
+			}
+		}
+	}
+}

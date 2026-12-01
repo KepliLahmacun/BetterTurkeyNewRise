@@ -1,0 +1,103 @@
+﻿l_english:
+ BTNR_MOD_NAME:0 "Better Turkey: New Rise"
+ VICTORY_POINTS_919:0 "Amasya"
+
+ # Decisions & Tooltips
+ TUR_btnr_radical_cure_for_ataturk:0 "Radical Clinical Mobilisation for the Gazi"
+ TUR_btnr_radical_cure_for_ataturk_desc:0 "Gazi Mustafa Kemal Atatürk's health has taken a grave turn. Rather than accepting passive decline or diplomatic figurehead status, we shall summon the nation's and Europe's most distinguished clinicians to enact a radical, decisive medical treatment. The Father of the Turks will rise again."
+ TUR_btnr_radical_cure_started_tt:0 "A dedicated medical committee of international and Turkish physicians begins round-the-clock intensive therapy. Atatürk cannot succumb during this treatment."
+ TUR_ataturk_takes_field_command_tt:0 "Mustafa Kemal Atatürk is restored with the §YEbedî Şef§! trait and assumes field command as a §YLevel 5 Field Marshal§!."
+ TUR_killigil_mio_unlocked_tt:0 "Unlocks the §YKilligil Endüstrileri§! Military Industrial Organization."
+
+ # Focus Tree
+ TUR_alti_okun_celik_iradesi:0 "The Steel Will of the Six Arrows"
+ TUR_alti_okun_celik_iradesi_desc:0 "Defying all expectations, Gazi Mustafa Kemal Atatürk has overcome his illness and resumed absolute authority. With the Six Arrows forged into steel, our nation stands united behind the Eternal Chief. The era of hesitation is over."
+ 
+ TUR_devletci_agir_sanayi:0 "Etatist Heavy Industry Drive"
+ TUR_devletci_agir_sanayi_desc:0 "True national sovereignty rests upon steel mills, blast furnaces, and locomotive works. Expanding our core industrial facilities in Ankara and Eskişehir ensures self-sufficiency in modern conflict."
+ 
+ TUR_harp_sanayii_seferberligi:0 "War Industry Mobilisation"
+ TUR_harp_sanayii_seferberligi_desc:0 "Directing all state-sponsored capital and private patriotic enterprises toward ammunition, artillery, and small arms production. Kırıkkale and Killigil armaments facilities shall manufacture the weapons of victory."
+ 
+ TUR_istikbal_goklerdedir:0 "The Future is in the Skies"
+ TUR_istikbal_goklerdedir_desc:0 "As the Gazi famously declared: 'The future is in the skies; a nation devoid of air power can never be sure of its independence.' Sponsoring national aviation academies, Vecihi Hürkuş's developments, and Demirağ's workshops."
+ 
+ TUR_misak_i_milli_tavizsizdir:0 "Unyielding National Pact"
+ TUR_misak_i_milli_tavizsizdir_desc:0 "The borders drafted in the National Pact of 1920 are sacred and non-negotiable. Hatay, Mosul, Kirkuk, Western Thrace, and the Aegean Islands rightfully belong to the sovereign Turkish homeland."
+ 
+ TUR_ordunun_modernizasyonu:0 "Gazi's Republican Army"
+ TUR_ordunun_modernizasyonu_desc:0 "Infusing our veteran army with mechanization, armored doctrine, and aggressive mobility under the direct strategic supervision of Mareşal Atatürk and Mareşal Çakmak."
+ 
+ TUR_bozkurt_pakti_kurulus:0 "The Bozkurt Pact"
+ TUR_bozkurt_pakti_kurulus_desc:0 "Turkey will neither bow to London, Paris, Moscow, nor Berlin. We shall raise the Grey Wolf banner and form an independent bloc of sovereign anti-imperialist nations."
+ bozkurt_pakti_faction:0 "Bozkurt Paktı"
+ 
+ TUR_sadabat_revizyonu:0 "Militarize the Saadabad Alliance"
+ TUR_sadabat_revizyonu_desc:0 "Transforming the diplomatic Saadabad Pact into an iron mutual defence treaty. Iran, Iraq, and Afghanistan shall stand shoulder to shoulder with Turkey against foreign encroachment."
+ 
+ TUR_balkan_hegemonyasi:0 "Iron Order in the Balkans"
+ TUR_balkan_hegemonyasi_desc:0 "Restoring balance and order to the Balkans by asserting Turkish strategic primacy over Thrace and the Aegean."
+ 
+ TUR_turan_yolu:0 "The Path of Greater Turan"
+ TUR_turan_yolu_desc:0 "From the Anatolian plateau to the Caspian basin and Central Asia, millions of Turkic brethren await liberation. We shall forge the historic brotherhood of Turan through decisive strategic action."
+ 
+ TUR_mihver_pazarligi:0 "Negotiate with the Axis"
+ TUR_mihver_pazarligi_desc:0 "Recognizing the mutual desire to dismantle British and French colonial hegemony in the Middle East and Mediterranean, we establish an ideological and strategic alliance with Berlin and Rome."
+ 
+ TUR_ortadogu_harekati:0 "Operation Levant & Mesopotamia"
+ TUR_ortadogu_harekati_desc:0 "Striking south against the Franco-British colonial mandates in Syria, Palestine, and Iraq to liberate the sacred Levant and secure our southern frontier."
+ 
+ TUR_akdeniz_ve_ege_hakimiyeti:0 "Domination of the Aegean & Eastern Med"
+ TUR_akdeniz_ve_ege_hakimiyeti_desc:0 "Reclaiming Cyprus and the Aegean islands to transform the eastern Mediterranean into a safe sea for Turkish navigation and national security."
+ 
+ TUR_kafkasya_petrolleri:0 "Caucasus Campaign: Baku Oilfields"
+ TUR_kafkasya_petrolleri_desc:0 "Launching an offensive through the Caucasus mountains to seize the oilfields of Baku and Batum, guaranteeing limitless energy for our mechanized forces."
+
+ # Events
+ btnr.1.t:0 "The Bozkurt Awakens: Gazi Mustafa Kemal Atatürk's Return"
+ btnr.1.desc:0 "Defying medical prognosis and astonishing observers around the globe, Gazi Mustafa Kemal Atatürk has staged a full recovery. Following intensive, groundbreaking treatment supervised by a united medical council, the Gazi has walked out of his residence in full military dress.\n\nAppearing before the Grand National Assembly, Atatürk delivered an electrifying address declaring that the era of concessions and timid neutrality has ended. Turkey will not be a spectator in the looming global storm; it will forge its destiny through unbending will and martial readiness."
+ btnr.1.a:0 "The Eternal Chief leads our nation and armies once more!"
+ 
+ btnr.2.t:0 "The Wolf of the Bosphorus Rises"
+ btnr.2.desc:0 "Sensational news from Ankara confirms that Mustafa Kemal Atatürk, previously reported to be fatally incapacitated, has completely recovered his vigor and assumed absolute command over the state, government, and armed forces of Turkey. Foreign observers report widespread nationalist fervor in Turkish cities."
+ btnr.2.a:0 "Ne mutlu Türk'üm diyene!"
+ btnr.2.b:0 "A formidable titan stands once more upon the straits."
+ 
+ btnr.10.t:0 "Misak-ı Millî Ultimatum: Return of Hatay"
+ btnr.10.desc:0 "Ankara has delivered an uncompromising diplomatic memorandum demanding the immediate evacuation of French garrisons and unconditional transfer of the Sanjak of Alexandretta (Hatay) to the Republic of Turkey. Turkish mechanized divisions are deployed along the Syrian border."
+ btnr.10.a:0 "Accede to the Turkish demand to avoid war."
+ btnr.10.b:0 "Refuse their audacious ultimatum."
+ 
+ btnr.11.t:0 "France Accedes to Turkish Demand"
+ btnr.11.desc:0 "Recognizing Turkish military resolve and unwilling to engage in a costly war in the Levant, the French government has agreed to transfer Hatay to Turkish administration."
+ btnr.11.a:0 "Hatay is Turkish, and shall remain Turkish forever!"
+ 
+ btnr.20.t:0 "Bozkurt Pact: Turkish Proposal for Military Union"
+ btnr.20.desc:0 "The Turkish Republic has invited us to sign an expanded collective security alliance under Turkish strategic coordination. Ankara pledges full protection against European imperialism in return for aligned foreign policy."
+ btnr.20.a:0 "Join our Turkish brothers in the Bozkurt Pact."
+ btnr.20.b:0 "We refuse to compromise our autonomy."
+ 
+ btnr.30.t:0 "Strategic Alliance with Turkey"
+ btnr.30.desc:0 "Gazi Mustafa Kemal Atatürk has officially communicated Turkey's readiness to join the Axis powers, proposing joint operations against British positions in the Levant and Soviet positions in the Caucasus."
+ btnr.30.a:0 "Welcome Turkey to our common crusade!"
+
+ # National Spirits & Traits
+ TUR_ebedi_sef:0 "Ebedî Şef"
+ TUR_ebedi_sef_desc:0 "The Eternal Chief. Revitalized by sheer willpower and worshipped by the armed forces, Mustafa Kemal Atatürk commands with unmatched authority, inspiring relentless tactical speed, unwavering defensive grit, and national devotion."
+ TUR_nuri_killigil_advisor_trait:0 "Master of Armaments"
+ TUR_nuri_demirag_industrialist_trait:0 "Pioneer Industrialist"
+ TUR_vecihi_hurkus_air_pioneer_trait:0 "Aviation Pioneer"
+ TUR_recep_peker_kemalist_ideologue:0 "Radical Kemalist Ideologue"
+ TUR_celik_irade:0 "Steel Will of the Six Arrows"
+ TUR_celik_irade_desc:0 "All societal and economic factions have been subordinated to national discipline and rearmament. The republic marches as one."
+ TUR_bozkurt_ruhu:0 "Spirit of the Bozkurt"
+ TUR_bozkurt_ruhu_desc:0 "Indomitable national spirit inspired by the ancestral banner of the Grey Wolf. Our divisions fight with supreme morale and tenacity."
+ TUR_turan_atesi:0 "The Flame of Turan"
+ TUR_turan_atesi_desc:0 "The vision of unifying Eurasia's Turkic peoples fires the zeal of commanders and recruits across the vast eastern campaign."
+ TUR_kafkas_fatihi:0 "Conqueror of the Caucasus"
+ TUR_kafkas_fatihi_desc:0 "Acquiring the rich petroleum basins of the Caucasus ensures limitless fuel reserves and mastery over difficult terrain."
+ btnr_axis_tech_bonus:0 "Axis Technical Cooperation"
+ btnr_industry_bonus:0 "State Industrial Mobilisation"
+ btnr_weapons_bonus:0 "National Arms Programme"
+ btnr_air_bonus:0 "Turkish Aviation Initiative"
+ btnr_armor_bonus:0 "Mechanized Doctrine Programme"
